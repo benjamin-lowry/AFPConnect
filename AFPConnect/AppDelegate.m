@@ -118,7 +118,7 @@
 }
 
 - (BOOL)validateMenuItem:(NSMenuItem *)menuItem {
-    if (menuItem.action == @selector(showConnect:))
+    if (menuItem.action == @selector(checkForUpdates:))
         return self.updaterController.updater.canCheckForUpdates;
     return YES;
 }
