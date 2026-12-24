@@ -1,0 +1,4 @@
+# AFPConnect scheme uses this LLDB init file when debugged via Xcode.
+# Its purpose is to ignore the SIGUSR2 signal libafpclient sends when waking the loop,
+# so we don't break into the debugger constantly
+process handle SIGUSR2 --notify false --pass true --stop false
